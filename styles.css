@@ -440,12 +440,12 @@
     }
 
     .footer-left, 
-    .footer-center, 
     .footer-right {
-      flex: 1;
+      flex: 0 0 auto;
     }
 
     .footer-center {
+      flex: 1;
       text-align: center;
       display: flex;
       gap: 24px;
@@ -1014,7 +1014,7 @@
 
     .pkg-quick {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
       gap: 18px;
       margin-top: 1.5rem;
       text-align: left;
@@ -1028,6 +1028,7 @@
       border-radius: 8px;
       font-size: 0.9rem;
       overflow-x: auto;
+      white-space: nowrap;
       margin: 0.6rem 0;
     }
 

@@ -11,10 +11,12 @@ Open-source Python tool for visualising **Newcastle–Ottawa Scale (NOS) risk-of
 
 ## Quick start
 
-Run it in the browser at [nos-tlplot.streamlit.app](https://nos-tlplot.streamlit.app), or install the Python package from [PyPI](https://pypi.org/project/nos-tlplot/):
+Run it in the browser at [nos-tlplot.streamlit.app](https://nos-tlplot.streamlit.app), or install the Python package from [PyPI](https://pypi.org/project/nos-tlplot/) or [conda-forge](https://anaconda.org/conda-forge/nos-tlplot):
 
 ```bash
 pip install nos-tlplot
+# or, with conda:
+conda install conda-forge::nos-tlplot
 
 # Command line
 nos-tlplot sample.csv output.png
@@ -67,4 +69,4 @@ Stars → RoB:
 Apache-2.0 
 
 
-Support: [Issues](https://github.com/aurumz-rgb/NOS-TLPlot/issues) 
+Support: [Issues](https://github.com/aurumz-rgb/NOS-TLPlot/issues) · [conda-forge feedstock](https://github.com/conda-forge/nos-tlplot-feedstock)

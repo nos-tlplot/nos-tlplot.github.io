@@ -10,6 +10,7 @@
 - [Web app (Streamlit)](https://nos-tlplot.streamlit.app): run the tool in the browser, upload CSV/Excel, export figures.
 - [Source code (GitHub)](https://github.com/aurumz-rgb/NOS-TLPlot): install with pip, command-line usage.
 - [Python package (PyPI)](https://pypi.org/project/nos-tlplot/): pip install nos-tlplot for the plotting engine with a CLI.
+- [conda-forge package](https://anaconda.org/conda-forge/nos-tlplot): conda install conda-forge::nos-tlplot for the same Python package via conda-forge.
 - [R package (nos.tlplotR)](https://nos-tlplot.github.io/nos.tlplotR/): remotes::install_github("nos-tlplot/nos.tlplotR") for the same plots from R; [packages guide](https://nos-tlplot.github.io/packages.html).
 - [Archived release (Zenodo)](https://doi.org/10.5281/zenodo.17065214): citable software archive.
 - [Software metapaper (JORS)](https://doi.org/10.5334/jors.635): peer-reviewed methods description.
@@ -46,8 +47,9 @@ dataset contains more than five studies.
 - [About](https://nos-tlplot.github.io/about.html): what NOS-TLPlot is and who it is for.
 - [Visualization Types](https://nos-tlplot.github.io/visualization-types.html): all 13 plot types with previews.
 - [Input Data](https://nos-tlplot.github.io/input-data.html): CSV/Excel format and templates.
+- [Packages](https://nos-tlplot.github.io/packages.html): Python package on PyPI and conda-forge, plus the R package.
 - [Citation](https://nos-tlplot.github.io/citation.html): how to cite NOS-TLPlot.
-- [Support](https://nos-tlplot.github.io/support.html): GitHub issues and contact email.
+- [Support](https://nos-tlplot.github.io/support.html): GitHub issues, contact email and conda-forge packaging support.
 
 ## Citation
 

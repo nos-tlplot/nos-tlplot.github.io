@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NOS-TLPlot Packages: Python (PyPI) & R (nos.tlplotR)</title>
-  <meta name="description" content="Install and use the NOS-TLPlot packages: the nos-tlplot Python package on PyPI and the nos.tlplotR R package. Publication-ready Newcastle-Ottawa Scale risk-of-bias plots in two lines of code.">
+  <title>NOS-TLPlot Packages: Python (PyPI & conda-forge) & R (nos.tlplotR)</title>
+  <meta name="description" content="Install and use the NOS-TLPlot packages: the nos-tlplot Python package on PyPI and conda-forge, and the nos.tlplotR R package. Publication-ready Newcastle-Ottawa Scale risk-of-bias plots in two lines of code.">
   <link rel="canonical" href="https://nos-tlplot.github.io/packages.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NOS-TLPlot">
-  <meta property="og:title" content="NOS-TLPlot Packages: Python (PyPI) & R (nos.tlplotR)">
-  <meta property="og:description" content="Install and use the NOS-TLPlot packages: the nos-tlplot Python package on PyPI and the nos.tlplotR R package. Publication-ready Newcastle-Ottawa Scale risk-of-bias plots in two lines of code.">
+  <meta property="og:title" content="NOS-TLPlot Packages: Python (PyPI & conda-forge) & R (nos.tlplotR)">
+  <meta property="og:description" content="Install and use the NOS-TLPlot packages: the nos-tlplot Python package on PyPI and conda-forge, and the nos.tlplotR R package. Publication-ready Newcastle-Ottawa Scale risk-of-bias plots in two lines of code.">
   <meta property="og:url" content="https://nos-tlplot.github.io/packages.html">
   <meta property="og:image" content="https://nos-tlplot.github.io/assets/preview1.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="NOS-TLPlot Packages: Python (PyPI) & R (nos.tlplotR)">
-  <meta name="twitter:description" content="Install and use the NOS-TLPlot packages: the nos-tlplot Python package on PyPI and the nos.tlplotR R package.">
+  <meta name="twitter:title" content="NOS-TLPlot Packages: Python (PyPI & conda-forge) & R (nos.tlplotR)">
+  <meta name="twitter:description" content="Install and use the NOS-TLPlot packages: the nos-tlplot Python package on PyPI and conda-forge, and the nos.tlplotR R package.">
   <link rel="icon" href="assets/favicon-48x48.png" type="image/png" sizes="48x48">
   <link rel="icon" href="assets/favicon-96x96.png" type="image/png" sizes="96x96">
   <link rel="icon" href="assets/favicon-180x180.png" type="image/png" sizes="180x180">
@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
-  <link rel="stylesheet" href="styles.css?v=3.0.5">
+  <link rel="stylesheet" href="styles.css?v=3.0.6">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -32,8 +32,8 @@
         "@type": "WebPage",
         "@id": "https://nos-tlplot.github.io/packages.html#webpage",
         "url": "https://nos-tlplot.github.io/packages.html",
-        "name": "NOS-TLPlot Packages: Python (PyPI) & R (nos.tlplotR)",
-        "description": "Install and use the NOS-TLPlot packages: the nos-tlplot Python package on PyPI and the nos.tlplotR R package.",
+        "name": "NOS-TLPlot Packages: Python (PyPI & conda-forge) & R (nos.tlplotR)",
+        "description": "Install and use the NOS-TLPlot packages: the nos-tlplot Python package on PyPI and conda-forge, and the nos.tlplotR R package.",
         "inLanguage": "en",
         "isPartOf": { "@id": "https://nos-tlplot.github.io/#website" },
         "about": { "@id": "https://nos-tlplot.github.io/#software" },
@@ -57,6 +57,10 @@
         "programmingLanguage": "Python",
         "description": "Python package for Newcastle-Ottawa Scale risk-of-bias visualizations.",
         "url": "https://pypi.org/project/nos-tlplot/",
+        "sameAs": [
+          "https://pypi.org/project/nos-tlplot/",
+          "https://anaconda.org/conda-forge/nos-tlplot"
+        ],
         "author": { "@type": "Person", "name": "Vihaan Sahu" },
         "license": "https://opensource.org/licenses/Apache-2.0"
       },
@@ -102,8 +106,8 @@
 
     <section class="section-header">
       <h2>Packages</h2>
-      <p>NOS-TLPlot ships as two installable packages, the <strong>Python package</strong> on PyPI and the
-      <strong>nos.tlplotR R package</strong>. Both drive the same plotting engine, so the figures come out
+      <p>NOS-TLPlot ships as two installable packages, the <strong>Python package</strong> on PyPI and
+      conda-forge, and the <strong>nos.tlplotR R package</strong>. Both drive the same plotting engine, so the figures come out
       identical: publication-ready, 300 DPI, in png, pdf, svg and tiff.</p>
     </section>
 
@@ -113,11 +117,14 @@
         <h2>Python package: <code>nos-tlplot</code></h2>
       </div>
       <p>The original engine. Every visualization, the four colour themes and the batch command line,
-      installable from <a href="https://pypi.org/project/nos-tlplot/" target="_blank">PyPI</a>.</p>
+      installable from <a href="https://pypi.org/project/nos-tlplot/" target="_blank">PyPI</a> or
+      <a href="https://anaconda.org/conda-forge/nos-tlplot" target="_blank">conda-forge</a>.</p>
 
       <div class="pkg-card">
         <h3>Install</h3>
         <pre><code>pip install nos-tlplot</code></pre>
+        <p>Or with conda, from conda-forge:</p>
+        <pre><code>conda install conda-forge::nos-tlplot</code></pre>
       </div>
 
       <div class="pkg-card">
@@ -133,6 +140,7 @@ nos_tlplot.plot_nos_visualization(df, "nos_plot.png")</code></pre>
 
       <div class="pkg-links">
         <a href="https://pypi.org/project/nos-tlplot/" target="_blank"><i class="fa-brands fa-python"></i> PyPI page</a>
+        <a href="https://anaconda.org/conda-forge/nos-tlplot" target="_blank"><i class="fa-solid fa-box-open"></i> conda-forge page</a>
         <a href="https://github.com/nos-tlplot/NOS-TLPlot-Package" target="_blank"><i class="fa-brands fa-github"></i> Package repository</a>
         <a href="index.html"><i class="fa-solid fa-chart-column"></i> All visualizations</a>
       </div>
@@ -191,8 +199,9 @@ plot_nos_visualization("my_nos_data.csv", "nos_plot.png")</code></pre>
         <p>Apache 2.0 License</p>
       </div>
       <div class="footer-center">
-        <a href="https://pypi.org/project/nos-tlplot/" target="_blank"><i class="fab fa-python"></i> PyPI Package</a>
-        <a href="https://nos-tlplot.github.io/nos.tlplotR/index.html" target="_blank"><i class="fab fa-r-project"></i> nos.tlplotR Package</a>
+        <a href="https://pypi.org/project/nos-tlplot/" target="_blank"><i class="fab fa-python"></i> PyPI</a>
+        <a href="https://anaconda.org/conda-forge/nos-tlplot" target="_blank"><i class="fa-solid fa-box-open"></i> conda-forge Package</a>
+        <a href="https://nos-tlplot.github.io/nos.tlplotR/index.html" target="_blank"><i class="fab fa-r-project"></i> R Package</a>
       </div>
       <div class="footer-right">
         <p><a href="https://aurumz-rgb.github.io" target="_blank">Made with 💛 by VS.</a></p>
